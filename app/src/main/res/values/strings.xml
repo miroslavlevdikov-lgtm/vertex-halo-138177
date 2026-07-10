@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Vertex Halo</string>
+
+    <!-- shared -->
+    <string name="price">£%1$.2f</string>
+
+    <!-- top bar titles -->
+    <string name="top_bar_home_title">Vertex Halo</string>
+    <string name="top_bar_cart_title">Your Basket</string>
+    <string name="top_bar_checkout_title">Secure Checkout</string>
+    <string name="top_bar_orders_title">Order History</string>
+    <string name="top_bar_settings_title">Preferences</string>
+    <string name="top_bar_product_details_title">Item Overview</string>
+
+    <!-- bottom bar navigation item titles -->
+    <string name="bottom_bar_nav_item_home_title">Shop</string>
+    <string name="bottom_bar_nav_item_cart_title">Basket</string>
+    <string name="bottom_bar_nav_item_orders_title">History</string>
+    <string name="bottom_bar_nav_item_settings_title">Preferences</string>
+
+    <!-- product categories -->
+    <string name="category_living">Living Spaces</string>
+    <string name="category_kitchen">Kitchen &amp; Dining</string>
+    <string name="category_lighting">Lighting</string>
+    <string name="category_smart_home">Smart Home</string>
+    <string name="category_accents">Accents &amp; Textiles</string>
+
+    <!-- onboarding screen -->
+    <string name="page_1_title">Curated for Every Room</string>
+    <string name="page_2_title">Appliances That Just Work</string>
+    <string name="page_3_title">Delivered, Set Up, Enjoyed</string>
+    <string name="page_1_description">Our in-house stylists hand-pick furniture, lighting and textiles that pair effortlessly — so every room feels finished, not furnished.</string>
+    <string name="page_2_description">Smart diffusers, induction cooktops and robotic cleaners that connect to one app. Less fiddling with manuals, more time enjoying your space.</string>
+    <string name="page_3_description">Track your order in real time and choose white-glove setup at checkout. We unbox, assemble and take the packaging away.</string>
+    <string name="next_button_title">Continue</string>
+    <string name="start_button_title">Enter Vertex Halo</string>
+    <string name="skip_button_title">Skip intro</string>
+
+    <!-- home/products screen -->
+    <string name="products_state_empty_primary_text">Nothing here yet — check back soon for new arrivals</string>
+    <string name="home_section_all_products">Full Collection</string>
+    <string name="home_section_filtered_products">Refined Selection</string>
+
+    <!-- product details screen -->
+    <string name="product_details_state_empty_primary_text">We couldn\'t load this item</string>
+    <string name="product_image_description">Product photo</string>
+    <string name="button_add_to_cart_label">Add to Basket</string>
+    <string name="product_details_about_section_title">Why you\'ll love it</string>
+
+    <!-- cart screen -->
+    <string name="cart_state_empty_primary_text">Your basket is empty — let\'s find something you\'ll love</string>
+    <string name="button_place_order_label">Review Order · £%1$.2f</string>
+    <string name="increase_quantity_icon_description">Increase quantity</string>
+    <string name="decrease_quantity_icon_description">Decrease quantity</string>
+    <string name="delete_item_icon_description">Remove item</string>
+    <string name="cart_total_label">Subtotal</string>
+
+    <!-- orders screen -->
+    <string name="orders_state_empty_primary_text">No orders on record — your first delivery starts here</string>
+    <string name="order_number">Order #%1$s</string>
+    <string name="order_customer">Placed by %1$s %2$s</string>
+    <string name="order_status_completed">Completed</string>
+    <string name="order_total_label">Total: £%1$.2f</string>
+
+    <!-- checkout screen -->
+    <string name="checkout_screen_title">Delivery Details</string>
+    <string name="checkout_text_field_first_name">First Name</string>
+    <string name="checkout_text_field_last_name">Last Name</string>
+    <string name="checkout_text_field_email">Email Address</string>
+    <string name="checkout_email_error">Enter a valid email so we can send your confirmation</string>
+    <string name="checkout_summary_title">Order Summary</string>
+    <string name="checkout_summary_body">Your basket contents are locked in once you confirm below.</string>
+    <string name="button_confirm_order_label">Confirm Order</string>
+
+    <!-- checkout dialog -->
+    <string name="checkout_dialog_title">You\'re All Set!</string>
+    <string name="checkout_dialog_order_number">Confirmation: #%1$s</string>
+    <string name="checkout_dialog_processing_message">We\'re preparing your items now. A confirmation email with tracking details is on its way.</string>
+    <string name="checkout_dialog_total_label">Total: £%1$.2f</string>
+    <string name="checkout_dialog_view_orders_button">View My Orders</string>
+
+    <!-- settings screen -->
+    <string name="settings_section_app_info">App Info</string>
+    <string name="settings_screen_version_label">Version</string>
+    <string name="app_version">1.0.0</string>
+
+    <!-- clear cart dialog -->
+    <string name="clear_cart_dialog_title">Empty your basket?</string>
+    <string name="clear_card_dialog_text">This removes every item currently in your basket. This can\'t be undone.</string>
+    <string name="button_confirm_clear_cart_title">Empty Basket</string>
+    <string name="button_cancel_clear_cart_title">Keep Items</string>
+
+    <!-- app top bar -->
+    <string name="clear_cart_icon_description">Empty basket</string>
+    <string name="navigate_back_icon_description">Go back</string>
+
+    <!-- splash screen -->
+    <string name="splash_tagline">Elevated Everyday Living</string>
+</resources>
